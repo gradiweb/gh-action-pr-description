@@ -1,0 +1,9 @@
+name: 'Astraea'
+description: 'Validates PR sections: Description, Task, Demo.'  
+runs:
+  using: 'node20'
+  main: 'index.js'
+
+branding:
+  icon: 'clipboard'
+  color: 'green'
